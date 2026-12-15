@@ -5,7 +5,7 @@ Video: [ZekAI Abi YouTube kanalı](https://www.youtube.com/@ZekaiAbi)
 
 **Ayarlar**
 - Görseller: Nano Banana 3, 16:9, x1
-- Klipler: Omni 1.2 Flash, **İçerik öğeleri** (Ingredients), 720p, 16:9, x1
+- Klipler: Omni Flash 1.2, **İçerik öğeleri** (Ingredients), 720p, 16:9, x1
 - Klipte konuşan karakter varsa: tek kısa cümle ve kısa bir hareket. Uzun hareket, repliği klibin sonuna sıkıştırır.
 
 ## 1 · Görseller (öğe sayfaları)
@@ -144,4 +144,4 @@ Gün batımı. Arkada öğrenciler taş basamaklardan çıkıp uzaklaşıyor, ta
 
 ## 3 · Birleştirme
 
-Klipler Flow'un **Sahne** düzenleyicisinde sırayla dizildi ve kırpıldı, sonra tek film olarak dışa aktarıldı.
+Klipler Flow'un **Scenebuilder** bölümünde sırayla dizildi ve kırpıldı, sonra tek film olarak dışa aktarıldı.
