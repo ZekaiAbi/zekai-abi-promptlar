@@ -1,6 +1,6 @@
 # Düşünen Taş · Google Flow promptları
 
-İlk çağda geçen, yaklaşık 80 saniyelik fotogerçekçi kısa film. Kamera yok, oyuncu yok; her şey Google Flow'da yapıldı.
+İlk çağda geçen, 82 saniyelik fotogerçekçi kısa film. Kamera yok, oyuncu yok; her şey Google Flow'da yapıldı.
 Video: [ZekAI Abi YouTube kanalı](https://www.youtube.com/@ZekaiAbi)
 
 **Ayarlar**
@@ -142,6 +142,32 @@ Una, dizlerinin üstündeki küçük taş levhada üç bölmeli levhadaki mamutu
 Gün batımı. Arkada öğrenciler taş basamaklardan çıkıp uzaklaşıyor, tahtada çizilmiş ağ duruyor. Bu adam kameraya dönüp sıcak, hafif muzip bir sesle Türkçe söylüyor: "Abin anlatsın, sen yap." Orta plan, sıcak turuncu ışık.
 ```
 
+### Düzeltmeler (yeniden üretilen 3 çekim)
+
+Üç çekimde model referansta olmayan bir şey ekledi. Çekimi baştan yazmadım: satırdaki **yeniden kullan** düğmesiyle aynı prompt'u,
+öğeleri ve süreyi geri getirip sonuna tek bir açık cümle ekledim.
+
+| # | Hata | Eklenen |
+|---|---|---|
+| A7 | Sınıf sütunlu, meşaleli bir iç avluya taşındı | aşağıdaki cümle |
+| A10 | Taş tahta yerine ahşap çerçeveli, sehpalı kara tahta; levha iki bölmeli | aşağıdaki cümle |
+| A3 | Karşılarına referansta olmayan ahşap bir pano geldi | **Tahta** öğesi + aşağıdaki cümle |
+
+**A7** (prompt'un sonuna)
+```
+Mekân yalnızca referanstaki açık hava taş amfi: arkada sisli vadi; iç mekân, duvar ve sütun yok. Kadrajda yalnızca bu adam, Toka ve Una var.
+```
+
+**A10** (prompt'un sonuna)
+```
+Tahta, referanstaki koyu gri arduvaz taş tahta: iki kalın kütük ayak üzerinde ip bağlarla duruyor; ahşap çerçeve ve sehpa yok. Levha da referanstaki gibi yatay ve üç bölmeli: solda mamut yandan, ortada arkadan, sağda başı.
+```
+
+**A3** (Tahta öğesini ekle, prompt'un sonuna)
+```
+Karşılarında duran tek nesne referanstaki koyu gri arduvaz taş tahta; ahşap pano ya da sehpa yok.
+```
+
 ## 3 · Birleştirme
 
-Klipler Flow'un **Scenebuilder** bölümünde sırayla dizildi ve kırpıldı, sonra tek film olarak dışa aktarıldı.
+Klipler Flow'un **Scenebuilder** bölümünde sırayla dizildi (düzeltilmiş çekimler eskilerinin yerine), sonra tek film olarak dışa aktarıldı (82 sn, 720p).
