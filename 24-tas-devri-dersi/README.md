@@ -1,7 +1,7 @@
 # Düşünen Taş · Google Flow promptları
 
 İlk çağda geçen, 82 saniyelik fotogerçekçi kısa film. Kamera yok, oyuncu yok; her şey Google Flow'da yapıldı.
-Video: [ZekAI Abi YouTube kanalı](https://www.youtube.com/@ZekaiAbi)
+Video: [Bir Çay Parasına Kısa Film Yaptım (Google Flow)](https://youtu.be/JFDqP1XoGiQ)
 
 **Ayarlar**
 - Görseller: Nano Banana 3, 16:9, x1
