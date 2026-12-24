@@ -1,7 +1,7 @@
 # Opus 5.5 mi, Opus 5.6 mı? · Kör test promptları
 
 İki modele aynı promptları verdik, her işi üçer kez yaptırdık, sonuçları model adını görmeden seçtik.
-Video: [ZekAI Abi YouTube kanalı](https://www.youtube.com/@ZekaiAbi)
+Video: [Opus 5.6'yı Gözüm Kapalı Seçer miyim?](https://youtu.be/G-Bq0Xm7qOY)
 
 **Koşullar**
 - Araç: Claude Code 2.1.355, 23 Aralık 2026
