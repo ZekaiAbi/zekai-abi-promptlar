@@ -1,7 +1,7 @@
 # Pil Peşinde · Unity'de kod yazmadan oyun
 
 Boş Unity projesinden bitmiş oyuna giden promptlar, videodaki sırayla.
-Video: [Unity'de Kod Yazmadan Oyun Yaptım](https://www.youtube.com/@ZekaiAbi) · Oyunun tamamı: [pil-pesinde](https://github.com/ZekaiAbi/pil-pesinde)
+Video: [Unity'de Kod Yazmadan Oyun Yaptım](https://youtu.be/XMgFOdTqHn4) · Oyunun tamamı: [pil-pesinde](https://github.com/ZekaiAbi/pil-pesinde)
 
 **Koşullar:** Unity 6.7 LTS (6000.7.0f1), Unity CLI 1.4.0, Claude Code 2.1.355, Claude Opus 5.6, 25 Aralık 2026.
 
